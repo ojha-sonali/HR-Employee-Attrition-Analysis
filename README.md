@@ -149,6 +149,24 @@ The corresponding SQL queries and outputs are available in the repository.
 - Small employee segments may produce less reliable attrition percentages.
 - The analysis is descriptive and does not predict individual employee resignations.
 
+## Interactive Excel Dashboard
+
+Developed an interactive Excel dashboard to complement the SQL-based HR attrition analysis and visualize key workforce trends.
+
+### Dashboard Features
+
+- KPI summaries for total employees, attrition count and attrition rate.
+- Interactive slicers for dynamic data filtering.
+- PivotTables for workforce segmentation.
+- Charts visualizing attrition across departments, job roles and age groups.
+- Business insights supporting employee retention strategies.
+
+### Download Dashboard
+
+[Download Interactive Excel Dashboard](hr_attrition_dashboard.xlsx.xlsx)
+
+Download and open the workbook in Microsoft Excel to explore the interactive dashboard.
+
 ## Conclusion
 
 This project demonstrates how SQL can transform raw employee data into meaningful business insights. The analysis highlights compensation, overtime and departmental differences as important areas for further investigation when developing employee retention strategies.
